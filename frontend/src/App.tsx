@@ -127,7 +127,7 @@ export default function App() {
                 selectedOptions.map((option) => (
                   <div key={option.id} className="flex items-center gap-2 text-xs font-medium text-slate-600">
                     <span className="h-0.5 w-5" />
-                    <span className="size-2 rounded-full" style={{ backgroundColor: option.color }} />
+                    <span className="size-3.5 rounded-full" style={{ backgroundColor: option.color }} />
                     {option.label}
                   </div>
                 ))
