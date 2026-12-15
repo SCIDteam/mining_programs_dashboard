@@ -1,0 +1,3562 @@
+{
+  "specializations": {
+    "GEOE": {
+      "admissions": {
+        "yearly": [
+          {
+            "degree": "MASC",
+            "year": 2010,
+            "count": 2
+          },
+          {
+            "degree": "MASC",
+            "year": 2011,
+            "count": 2
+          },
+          {
+            "degree": "MASC",
+            "year": 2012,
+            "count": 3
+          },
+          {
+            "degree": "MASC",
+            "year": 2013,
+            "count": 3
+          },
+          {
+            "degree": "MASC",
+            "year": 2014,
+            "count": 1
+          },
+          {
+            "degree": "MASC",
+            "year": 2015,
+            "count": 2
+          },
+          {
+            "degree": "MASC",
+            "year": 2016,
+            "count": 0
+          },
+          {
+            "degree": "MASC",
+            "year": 2017,
+            "count": 1
+          },
+          {
+            "degree": "MASC",
+            "year": 2018,
+            "count": 2
+          },
+          {
+            "degree": "MASC",
+            "year": 2019,
+            "count": 2
+          },
+          {
+            "degree": "MASC",
+            "year": 2020,
+            "count": 2
+          },
+          {
+            "degree": "MASC",
+            "year": 2021,
+            "count": 5
+          },
+          {
+            "degree": "MASC",
+            "year": 2022,
+            "count": 5
+          },
+          {
+            "degree": "MASC",
+            "year": 2023,
+            "count": 2
+          },
+          {
+            "degree": "MASC",
+            "year": 2024,
+            "count": 1
+          },
+          {
+            "degree": "MASC",
+            "year": 2025,
+            "count": 2
+          },
+          {
+            "degree": "MASC",
+            "year": 2026,
+            "count": 2
+          },
+          {
+            "degree": "MENG",
+            "year": 2010,
+            "count": 4
+          },
+          {
+            "degree": "MENG",
+            "year": 2011,
+            "count": 5
+          },
+          {
+            "degree": "MENG",
+            "year": 2012,
+            "count": 6
+          },
+          {
+            "degree": "MENG",
+            "year": 2013,
+            "count": 7
+          },
+          {
+            "degree": "MENG",
+            "year": 2014,
+            "count": 8
+          },
+          {
+            "degree": "MENG",
+            "year": 2015,
+            "count": 7
+          },
+          {
+            "degree": "MENG",
+            "year": 2016,
+            "count": 12
+          },
+          {
+            "degree": "MENG",
+            "year": 2017,
+            "count": 3
+          },
+          {
+            "degree": "MENG",
+            "year": 2018,
+            "count": 5
+          },
+          {
+            "degree": "MENG",
+            "year": 2019,
+            "count": 3
+          },
+          {
+            "degree": "MENG",
+            "year": 2020,
+            "count": 6
+          },
+          {
+            "degree": "MENG",
+            "year": 2021,
+            "count": 14
+          },
+          {
+            "degree": "MENG",
+            "year": 2022,
+            "count": 13
+          },
+          {
+            "degree": "MENG",
+            "year": 2023,
+            "count": 10
+          },
+          {
+            "degree": "MENG",
+            "year": 2024,
+            "count": 10
+          },
+          {
+            "degree": "MENG",
+            "year": 2025,
+            "count": 9
+          },
+          {
+            "degree": "MENG",
+            "year": 2026,
+            "count": 13
+          },
+          {
+            "degree": "PHD",
+            "year": 2010,
+            "count": 0
+          },
+          {
+            "degree": "PHD",
+            "year": 2011,
+            "count": 0
+          },
+          {
+            "degree": "PHD",
+            "year": 2012,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2013,
+            "count": 0
+          },
+          {
+            "degree": "PHD",
+            "year": 2014,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2015,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2016,
+            "count": 0
+          },
+          {
+            "degree": "PHD",
+            "year": 2017,
+            "count": 3
+          },
+          {
+            "degree": "PHD",
+            "year": 2018,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2019,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2020,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2021,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2022,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2023,
+            "count": 3
+          },
+          {
+            "degree": "PHD",
+            "year": 2024,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2025,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2026,
+            "count": 0
+          }
+        ],
+        "totals": {
+          "MASC": 37,
+          "MENG": 135,
+          "PHD": 18
+        }
+      },
+      "enrollment": {
+        "yearly": [
+          {
+            "degree": "MASC",
+            "year": 2010,
+            "count": 14
+          },
+          {
+            "degree": "MASC",
+            "year": 2011,
+            "count": 15
+          },
+          {
+            "degree": "MASC",
+            "year": 2012,
+            "count": 21
+          },
+          {
+            "degree": "MASC",
+            "year": 2013,
+            "count": 24
+          },
+          {
+            "degree": "MASC",
+            "year": 2014,
+            "count": 17
+          },
+          {
+            "degree": "MASC",
+            "year": 2015,
+            "count": 13
+          },
+          {
+            "degree": "MASC",
+            "year": 2016,
+            "count": 8
+          },
+          {
+            "degree": "MASC",
+            "year": 2017,
+            "count": 6
+          },
+          {
+            "degree": "MASC",
+            "year": 2018,
+            "count": 9
+          },
+          {
+            "degree": "MASC",
+            "year": 2019,
+            "count": 9
+          },
+          {
+            "degree": "MASC",
+            "year": 2020,
+            "count": 15
+          },
+          {
+            "degree": "MASC",
+            "year": 2021,
+            "count": 28
+          },
+          {
+            "degree": "MASC",
+            "year": 2022,
+            "count": 30
+          },
+          {
+            "degree": "MASC",
+            "year": 2023,
+            "count": 30
+          },
+          {
+            "degree": "MASC",
+            "year": 2024,
+            "count": 23
+          },
+          {
+            "degree": "MASC",
+            "year": 2025,
+            "count": 22
+          },
+          {
+            "degree": "MASC",
+            "year": 2026,
+            "count": 8
+          },
+          {
+            "degree": "MENG",
+            "year": 2010,
+            "count": 18
+          },
+          {
+            "degree": "MENG",
+            "year": 2011,
+            "count": 23
+          },
+          {
+            "degree": "MENG",
+            "year": 2012,
+            "count": 22
+          },
+          {
+            "degree": "MENG",
+            "year": 2013,
+            "count": 25
+          },
+          {
+            "degree": "MENG",
+            "year": 2014,
+            "count": 29
+          },
+          {
+            "degree": "MENG",
+            "year": 2015,
+            "count": 25
+          },
+          {
+            "degree": "MENG",
+            "year": 2016,
+            "count": 35
+          },
+          {
+            "degree": "MENG",
+            "year": 2017,
+            "count": 16
+          },
+          {
+            "degree": "MENG",
+            "year": 2018,
+            "count": 17
+          },
+          {
+            "degree": "MENG",
+            "year": 2019,
+            "count": 14
+          },
+          {
+            "degree": "MENG",
+            "year": 2020,
+            "count": 16
+          },
+          {
+            "degree": "MENG",
+            "year": 2021,
+            "count": 40
+          },
+          {
+            "degree": "MENG",
+            "year": 2022,
+            "count": 52
+          },
+          {
+            "degree": "MENG",
+            "year": 2023,
+            "count": 38
+          },
+          {
+            "degree": "MENG",
+            "year": 2024,
+            "count": 43
+          },
+          {
+            "degree": "MENG",
+            "year": 2025,
+            "count": 44
+          },
+          {
+            "degree": "MENG",
+            "year": 2026,
+            "count": 20
+          },
+          {
+            "degree": "PHD",
+            "year": 2010,
+            "count": 24
+          },
+          {
+            "degree": "PHD",
+            "year": 2011,
+            "count": 21
+          },
+          {
+            "degree": "PHD",
+            "year": 2012,
+            "count": 22
+          },
+          {
+            "degree": "PHD",
+            "year": 2013,
+            "count": 20
+          },
+          {
+            "degree": "PHD",
+            "year": 2014,
+            "count": 27
+          },
+          {
+            "degree": "PHD",
+            "year": 2015,
+            "count": 30
+          },
+          {
+            "degree": "PHD",
+            "year": 2016,
+            "count": 22
+          },
+          {
+            "degree": "PHD",
+            "year": 2017,
+            "count": 22
+          },
+          {
+            "degree": "PHD",
+            "year": 2018,
+            "count": 23
+          },
+          {
+            "degree": "PHD",
+            "year": 2019,
+            "count": 26
+          },
+          {
+            "degree": "PHD",
+            "year": 2020,
+            "count": 25
+          },
+          {
+            "degree": "PHD",
+            "year": 2021,
+            "count": 21
+          },
+          {
+            "degree": "PHD",
+            "year": 2022,
+            "count": 27
+          },
+          {
+            "degree": "PHD",
+            "year": 2023,
+            "count": 28
+          },
+          {
+            "degree": "PHD",
+            "year": 2024,
+            "count": 31
+          },
+          {
+            "degree": "PHD",
+            "year": 2025,
+            "count": 33
+          },
+          {
+            "degree": "PHD",
+            "year": 2026,
+            "count": 10
+          }
+        ],
+        "totals": {
+          "MASC": 292,
+          "MENG": 477,
+          "PHD": 412
+        }
+      },
+      "degreesAwarded": {
+        "yearly": [
+          {
+            "degree": "MASC",
+            "year": 2010,
+            "count": 1
+          },
+          {
+            "degree": "MASC",
+            "year": 2011,
+            "count": 2
+          },
+          {
+            "degree": "MASC",
+            "year": 2012,
+            "count": 1
+          },
+          {
+            "degree": "MASC",
+            "year": 2013,
+            "count": 2
+          },
+          {
+            "degree": "MASC",
+            "year": 2014,
+            "count": 2
+          },
+          {
+            "degree": "MASC",
+            "year": 2015,
+            "count": 3
+          },
+          {
+            "degree": "MASC",
+            "year": 2016,
+            "count": 2
+          },
+          {
+            "degree": "MASC",
+            "year": 2017,
+            "count": 1
+          },
+          {
+            "degree": "MASC",
+            "year": 2018,
+            "count": 2
+          },
+          {
+            "degree": "MASC",
+            "year": 2020,
+            "count": 1
+          },
+          {
+            "degree": "MASC",
+            "year": 2022,
+            "count": 3
+          },
+          {
+            "degree": "MASC",
+            "year": 2023,
+            "count": 3
+          },
+          {
+            "degree": "MASC",
+            "year": 2024,
+            "count": 5
+          },
+          {
+            "degree": "MASC",
+            "year": 2025,
+            "count": 1
+          },
+          {
+            "degree": "MENG",
+            "year": 2010,
+            "count": 5
+          },
+          {
+            "degree": "MENG",
+            "year": 2011,
+            "count": 4
+          },
+          {
+            "degree": "MENG",
+            "year": 2012,
+            "count": 4
+          },
+          {
+            "degree": "MENG",
+            "year": 2013,
+            "count": 4
+          },
+          {
+            "degree": "MENG",
+            "year": 2014,
+            "count": 7
+          },
+          {
+            "degree": "MENG",
+            "year": 2015,
+            "count": 9
+          },
+          {
+            "degree": "MENG",
+            "year": 2016,
+            "count": 8
+          },
+          {
+            "degree": "MENG",
+            "year": 2017,
+            "count": 10
+          },
+          {
+            "degree": "MENG",
+            "year": 2018,
+            "count": 3
+          },
+          {
+            "degree": "MENG",
+            "year": 2019,
+            "count": 4
+          },
+          {
+            "degree": "MENG",
+            "year": 2020,
+            "count": 4
+          },
+          {
+            "degree": "MENG",
+            "year": 2021,
+            "count": 4
+          },
+          {
+            "degree": "MENG",
+            "year": 2022,
+            "count": 10
+          },
+          {
+            "degree": "MENG",
+            "year": 2023,
+            "count": 13
+          },
+          {
+            "degree": "MENG",
+            "year": 2024,
+            "count": 12
+          },
+          {
+            "degree": "MENG",
+            "year": 2025,
+            "count": 12
+          },
+          {
+            "degree": "MENG",
+            "year": 2026,
+            "count": 3
+          },
+          {
+            "degree": "PHD",
+            "year": 2010,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2011,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2012,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2013,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2015,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2016,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2017,
+            "count": 3
+          },
+          {
+            "degree": "PHD",
+            "year": 2018,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2019,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2022,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2023,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2024,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2025,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2026,
+            "count": 3
+          }
+        ],
+        "totals": {
+          "MASC": 29,
+          "MENG": 116,
+          "PHD": 21
+        }
+      }
+    },
+    "GEOL": {
+      "admissions": {
+        "yearly": [
+          {
+            "degree": "MSC",
+            "year": 2010,
+            "count": 23
+          },
+          {
+            "degree": "MSC",
+            "year": 2011,
+            "count": 17
+          },
+          {
+            "degree": "MSC",
+            "year": 2012,
+            "count": 15
+          },
+          {
+            "degree": "MSC",
+            "year": 2013,
+            "count": 17
+          },
+          {
+            "degree": "MSC",
+            "year": 2014,
+            "count": 24
+          },
+          {
+            "degree": "MSC",
+            "year": 2015,
+            "count": 12
+          },
+          {
+            "degree": "MSC",
+            "year": 2016,
+            "count": 5
+          },
+          {
+            "degree": "MSC",
+            "year": 2017,
+            "count": 17
+          },
+          {
+            "degree": "MSC",
+            "year": 2018,
+            "count": 12
+          },
+          {
+            "degree": "MSC",
+            "year": 2019,
+            "count": 11
+          },
+          {
+            "degree": "MSC",
+            "year": 2020,
+            "count": 9
+          },
+          {
+            "degree": "MSC",
+            "year": 2021,
+            "count": 10
+          },
+          {
+            "degree": "MSC",
+            "year": 2022,
+            "count": 14
+          },
+          {
+            "degree": "MSC",
+            "year": 2023,
+            "count": 11
+          },
+          {
+            "degree": "MSC",
+            "year": 2024,
+            "count": 10
+          },
+          {
+            "degree": "MSC",
+            "year": 2025,
+            "count": 8
+          },
+          {
+            "degree": "MSC",
+            "year": 2026,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2010,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2011,
+            "count": 6
+          },
+          {
+            "degree": "PHD",
+            "year": 2012,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2013,
+            "count": 3
+          },
+          {
+            "degree": "PHD",
+            "year": 2014,
+            "count": 6
+          },
+          {
+            "degree": "PHD",
+            "year": 2015,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2016,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2017,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2018,
+            "count": 3
+          },
+          {
+            "degree": "PHD",
+            "year": 2019,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2020,
+            "count": 7
+          },
+          {
+            "degree": "PHD",
+            "year": 2021,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2022,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2023,
+            "count": 0
+          },
+          {
+            "degree": "PHD",
+            "year": 2024,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2025,
+            "count": 3
+          },
+          {
+            "degree": "PHD",
+            "year": 2026,
+            "count": 3
+          }
+        ],
+        "totals": {
+          "MSC": 219,
+          "PHD": 53
+        }
+      },
+      "enrollment": {
+        "yearly": [
+          {
+            "degree": "MSC",
+            "year": 2010,
+            "count": 141
+          },
+          {
+            "degree": "MSC",
+            "year": 2011,
+            "count": 152
+          },
+          {
+            "degree": "MSC",
+            "year": 2012,
+            "count": 138
+          },
+          {
+            "degree": "MSC",
+            "year": 2013,
+            "count": 140
+          },
+          {
+            "degree": "MSC",
+            "year": 2014,
+            "count": 160
+          },
+          {
+            "degree": "MSC",
+            "year": 2015,
+            "count": 139
+          },
+          {
+            "degree": "MSC",
+            "year": 2016,
+            "count": 107
+          },
+          {
+            "degree": "MSC",
+            "year": 2017,
+            "count": 113
+          },
+          {
+            "degree": "MSC",
+            "year": 2018,
+            "count": 118
+          },
+          {
+            "degree": "MSC",
+            "year": 2019,
+            "count": 117
+          },
+          {
+            "degree": "MSC",
+            "year": 2020,
+            "count": 100
+          },
+          {
+            "degree": "MSC",
+            "year": 2021,
+            "count": 82
+          },
+          {
+            "degree": "MSC",
+            "year": 2022,
+            "count": 93
+          },
+          {
+            "degree": "MSC",
+            "year": 2023,
+            "count": 105
+          },
+          {
+            "degree": "MSC",
+            "year": 2024,
+            "count": 117
+          },
+          {
+            "degree": "MSC",
+            "year": 2025,
+            "count": 117
+          },
+          {
+            "degree": "MSC",
+            "year": 2026,
+            "count": 34
+          },
+          {
+            "degree": "PHD",
+            "year": 2010,
+            "count": 79
+          },
+          {
+            "degree": "PHD",
+            "year": 2011,
+            "count": 90
+          },
+          {
+            "degree": "PHD",
+            "year": 2012,
+            "count": 91
+          },
+          {
+            "degree": "PHD",
+            "year": 2013,
+            "count": 79
+          },
+          {
+            "degree": "PHD",
+            "year": 2014,
+            "count": 77
+          },
+          {
+            "degree": "PHD",
+            "year": 2015,
+            "count": 83
+          },
+          {
+            "degree": "PHD",
+            "year": 2016,
+            "count": 87
+          },
+          {
+            "degree": "PHD",
+            "year": 2017,
+            "count": 84
+          },
+          {
+            "degree": "PHD",
+            "year": 2018,
+            "count": 75
+          },
+          {
+            "degree": "PHD",
+            "year": 2019,
+            "count": 63
+          },
+          {
+            "degree": "PHD",
+            "year": 2020,
+            "count": 71
+          },
+          {
+            "degree": "PHD",
+            "year": 2021,
+            "count": 86
+          },
+          {
+            "degree": "PHD",
+            "year": 2022,
+            "count": 84
+          },
+          {
+            "degree": "PHD",
+            "year": 2023,
+            "count": 81
+          },
+          {
+            "degree": "PHD",
+            "year": 2024,
+            "count": 89
+          },
+          {
+            "degree": "PHD",
+            "year": 2025,
+            "count": 83
+          },
+          {
+            "degree": "PHD",
+            "year": 2026,
+            "count": 27
+          }
+        ],
+        "totals": {
+          "MSC": 1973,
+          "PHD": 1329
+        }
+      },
+      "degreesAwarded": {
+        "yearly": [
+          {
+            "degree": "MSC",
+            "year": 2010,
+            "count": 11
+          },
+          {
+            "degree": "MSC",
+            "year": 2011,
+            "count": 12
+          },
+          {
+            "degree": "MSC",
+            "year": 2012,
+            "count": 13
+          },
+          {
+            "degree": "MSC",
+            "year": 2013,
+            "count": 15
+          },
+          {
+            "degree": "MSC",
+            "year": 2014,
+            "count": 16
+          },
+          {
+            "degree": "MSC",
+            "year": 2015,
+            "count": 12
+          },
+          {
+            "degree": "MSC",
+            "year": 2016,
+            "count": 14
+          },
+          {
+            "degree": "MSC",
+            "year": 2017,
+            "count": 13
+          },
+          {
+            "degree": "MSC",
+            "year": 2018,
+            "count": 9
+          },
+          {
+            "degree": "MSC",
+            "year": 2019,
+            "count": 6
+          },
+          {
+            "degree": "MSC",
+            "year": 2020,
+            "count": 14
+          },
+          {
+            "degree": "MSC",
+            "year": 2021,
+            "count": 11
+          },
+          {
+            "degree": "MSC",
+            "year": 2022,
+            "count": 8
+          },
+          {
+            "degree": "MSC",
+            "year": 2023,
+            "count": 4
+          },
+          {
+            "degree": "MSC",
+            "year": 2024,
+            "count": 5
+          },
+          {
+            "degree": "MSC",
+            "year": 2025,
+            "count": 8
+          },
+          {
+            "degree": "MSC",
+            "year": 2026,
+            "count": 7
+          },
+          {
+            "degree": "PHD",
+            "year": 2010,
+            "count": 5
+          },
+          {
+            "degree": "PHD",
+            "year": 2011,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2012,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2013,
+            "count": 5
+          },
+          {
+            "degree": "PHD",
+            "year": 2014,
+            "count": 7
+          },
+          {
+            "degree": "PHD",
+            "year": 2015,
+            "count": 6
+          },
+          {
+            "degree": "PHD",
+            "year": 2016,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2017,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2018,
+            "count": 7
+          },
+          {
+            "degree": "PHD",
+            "year": 2019,
+            "count": 5
+          },
+          {
+            "degree": "PHD",
+            "year": 2020,
+            "count": 5
+          },
+          {
+            "degree": "PHD",
+            "year": 2021,
+            "count": 3
+          },
+          {
+            "degree": "PHD",
+            "year": 2022,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2023,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2024,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2025,
+            "count": 6
+          },
+          {
+            "degree": "PHD",
+            "year": 2026,
+            "count": 3
+          }
+        ],
+        "totals": {
+          "MSC": 178,
+          "PHD": 68
+        }
+      }
+    },
+    "GEOP": {
+      "admissions": {
+        "yearly": [
+          {
+            "degree": "MASC",
+            "year": 2010,
+            "count": 0
+          },
+          {
+            "degree": "MASC",
+            "year": 2011,
+            "count": 0
+          },
+          {
+            "degree": "MASC",
+            "year": 2012,
+            "count": 0
+          },
+          {
+            "degree": "MASC",
+            "year": 2013,
+            "count": 0
+          },
+          {
+            "degree": "MASC",
+            "year": 2014,
+            "count": 0
+          },
+          {
+            "degree": "MASC",
+            "year": 2015,
+            "count": 1
+          },
+          {
+            "degree": "MASC",
+            "year": 2016,
+            "count": 0
+          },
+          {
+            "degree": "MASC",
+            "year": 2017,
+            "count": 0
+          },
+          {
+            "degree": "MASC",
+            "year": 2018,
+            "count": 0
+          },
+          {
+            "degree": "MASC",
+            "year": 2019,
+            "count": 0
+          },
+          {
+            "degree": "MASC",
+            "year": 2020,
+            "count": 0
+          },
+          {
+            "degree": "MASC",
+            "year": 2021,
+            "count": 1
+          },
+          {
+            "degree": "MASC",
+            "year": 2022,
+            "count": 0
+          },
+          {
+            "degree": "MASC",
+            "year": 2023,
+            "count": 0
+          },
+          {
+            "degree": "MASC",
+            "year": 2024,
+            "count": 0
+          },
+          {
+            "degree": "MASC",
+            "year": 2025,
+            "count": 0
+          },
+          {
+            "degree": "MASC",
+            "year": 2026,
+            "count": 0
+          },
+          {
+            "degree": "MSC",
+            "year": 2010,
+            "count": 5
+          },
+          {
+            "degree": "MSC",
+            "year": 2011,
+            "count": 6
+          },
+          {
+            "degree": "MSC",
+            "year": 2012,
+            "count": 3
+          },
+          {
+            "degree": "MSC",
+            "year": 2013,
+            "count": 4
+          },
+          {
+            "degree": "MSC",
+            "year": 2014,
+            "count": 4
+          },
+          {
+            "degree": "MSC",
+            "year": 2015,
+            "count": 3
+          },
+          {
+            "degree": "MSC",
+            "year": 2016,
+            "count": 2
+          },
+          {
+            "degree": "MSC",
+            "year": 2017,
+            "count": 2
+          },
+          {
+            "degree": "MSC",
+            "year": 2018,
+            "count": 6
+          },
+          {
+            "degree": "MSC",
+            "year": 2019,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2020,
+            "count": 2
+          },
+          {
+            "degree": "MSC",
+            "year": 2021,
+            "count": 3
+          },
+          {
+            "degree": "MSC",
+            "year": 2022,
+            "count": 4
+          },
+          {
+            "degree": "MSC",
+            "year": 2023,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2024,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2025,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2026,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2010,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2011,
+            "count": 5
+          },
+          {
+            "degree": "PHD",
+            "year": 2012,
+            "count": 5
+          },
+          {
+            "degree": "PHD",
+            "year": 2013,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2014,
+            "count": 5
+          },
+          {
+            "degree": "PHD",
+            "year": 2015,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2016,
+            "count": 3
+          },
+          {
+            "degree": "PHD",
+            "year": 2017,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2018,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2019,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2020,
+            "count": 0
+          },
+          {
+            "degree": "PHD",
+            "year": 2021,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2022,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2023,
+            "count": 0
+          },
+          {
+            "degree": "PHD",
+            "year": 2024,
+            "count": 5
+          },
+          {
+            "degree": "PHD",
+            "year": 2025,
+            "count": 3
+          },
+          {
+            "degree": "PHD",
+            "year": 2026,
+            "count": 2
+          }
+        ],
+        "totals": {
+          "MASC": 2,
+          "MSC": 50,
+          "PHD": 44
+        }
+      },
+      "enrollment": {
+        "yearly": [
+          {
+            "degree": "MASC",
+            "year": 2015,
+            "count": 3
+          },
+          {
+            "degree": "MASC",
+            "year": 2016,
+            "count": 3
+          },
+          {
+            "degree": "MASC",
+            "year": 2021,
+            "count": 2
+          },
+          {
+            "degree": "MSC",
+            "year": 2010,
+            "count": 35
+          },
+          {
+            "degree": "MSC",
+            "year": 2011,
+            "count": 30
+          },
+          {
+            "degree": "MSC",
+            "year": 2012,
+            "count": 27
+          },
+          {
+            "degree": "MSC",
+            "year": 2013,
+            "count": 27
+          },
+          {
+            "degree": "MSC",
+            "year": 2014,
+            "count": 26
+          },
+          {
+            "degree": "MSC",
+            "year": 2015,
+            "count": 28
+          },
+          {
+            "degree": "MSC",
+            "year": 2016,
+            "count": 26
+          },
+          {
+            "degree": "MSC",
+            "year": 2017,
+            "count": 20
+          },
+          {
+            "degree": "MSC",
+            "year": 2018,
+            "count": 24
+          },
+          {
+            "degree": "MSC",
+            "year": 2019,
+            "count": 13
+          },
+          {
+            "degree": "MSC",
+            "year": 2020,
+            "count": 8
+          },
+          {
+            "degree": "MSC",
+            "year": 2021,
+            "count": 23
+          },
+          {
+            "degree": "MSC",
+            "year": 2022,
+            "count": 30
+          },
+          {
+            "degree": "MSC",
+            "year": 2023,
+            "count": 32
+          },
+          {
+            "degree": "MSC",
+            "year": 2024,
+            "count": 17
+          },
+          {
+            "degree": "MSC",
+            "year": 2025,
+            "count": 15
+          },
+          {
+            "degree": "MSC",
+            "year": 2026,
+            "count": 6
+          },
+          {
+            "degree": "PHD",
+            "year": 2010,
+            "count": 47
+          },
+          {
+            "degree": "PHD",
+            "year": 2011,
+            "count": 61
+          },
+          {
+            "degree": "PHD",
+            "year": 2012,
+            "count": 84
+          },
+          {
+            "degree": "PHD",
+            "year": 2013,
+            "count": 102
+          },
+          {
+            "degree": "PHD",
+            "year": 2014,
+            "count": 105
+          },
+          {
+            "degree": "PHD",
+            "year": 2015,
+            "count": 108
+          },
+          {
+            "degree": "PHD",
+            "year": 2016,
+            "count": 98
+          },
+          {
+            "degree": "PHD",
+            "year": 2017,
+            "count": 77
+          },
+          {
+            "degree": "PHD",
+            "year": 2018,
+            "count": 48
+          },
+          {
+            "degree": "PHD",
+            "year": 2019,
+            "count": 47
+          },
+          {
+            "degree": "PHD",
+            "year": 2020,
+            "count": 46
+          },
+          {
+            "degree": "PHD",
+            "year": 2021,
+            "count": 39
+          },
+          {
+            "degree": "PHD",
+            "year": 2022,
+            "count": 39
+          },
+          {
+            "degree": "PHD",
+            "year": 2023,
+            "count": 32
+          },
+          {
+            "degree": "PHD",
+            "year": 2024,
+            "count": 47
+          },
+          {
+            "degree": "PHD",
+            "year": 2025,
+            "count": 48
+          },
+          {
+            "degree": "PHD",
+            "year": 2026,
+            "count": 18
+          }
+        ],
+        "totals": {
+          "MASC": 8,
+          "MSC": 387,
+          "PHD": 1046
+        }
+      },
+      "degreesAwarded": {
+        "yearly": [
+          {
+            "degree": "MSC",
+            "year": 2010,
+            "count": 2
+          },
+          {
+            "degree": "MSC",
+            "year": 2011,
+            "count": 2
+          },
+          {
+            "degree": "MSC",
+            "year": 2012,
+            "count": 3
+          },
+          {
+            "degree": "MSC",
+            "year": 2013,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2014,
+            "count": 3
+          },
+          {
+            "degree": "MSC",
+            "year": 2015,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2016,
+            "count": 2
+          },
+          {
+            "degree": "MSC",
+            "year": 2017,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2018,
+            "count": 4
+          },
+          {
+            "degree": "MSC",
+            "year": 2020,
+            "count": 2
+          },
+          {
+            "degree": "MSC",
+            "year": 2022,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2024,
+            "count": 6
+          },
+          {
+            "degree": "MSC",
+            "year": 2025,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2010,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2011,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2012,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2013,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2014,
+            "count": 5
+          },
+          {
+            "degree": "PHD",
+            "year": 2015,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2016,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2017,
+            "count": 8
+          },
+          {
+            "degree": "PHD",
+            "year": 2018,
+            "count": 6
+          },
+          {
+            "degree": "PHD",
+            "year": 2019,
+            "count": 6
+          },
+          {
+            "degree": "PHD",
+            "year": 2020,
+            "count": 3
+          },
+          {
+            "degree": "PHD",
+            "year": 2021,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2022,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2023,
+            "count": 6
+          },
+          {
+            "degree": "PHD",
+            "year": 2024,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2025,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2026,
+            "count": 1
+          }
+        ],
+        "totals": {
+          "MSC": 30,
+          "PHD": 58
+        }
+      }
+    }
+  },
+  "departments": {
+    "MTRL": {
+      "admissions": {
+        "yearly": [
+          {
+            "degree": "MASC",
+            "year": 2010,
+            "count": 14
+          },
+          {
+            "degree": "MASC",
+            "year": 2011,
+            "count": 10
+          },
+          {
+            "degree": "MASC",
+            "year": 2012,
+            "count": 14
+          },
+          {
+            "degree": "MASC",
+            "year": 2013,
+            "count": 16
+          },
+          {
+            "degree": "MASC",
+            "year": 2014,
+            "count": 9
+          },
+          {
+            "degree": "MASC",
+            "year": 2015,
+            "count": 9
+          },
+          {
+            "degree": "MASC",
+            "year": 2016,
+            "count": 8
+          },
+          {
+            "degree": "MASC",
+            "year": 2017,
+            "count": 13
+          },
+          {
+            "degree": "MASC",
+            "year": 2018,
+            "count": 15
+          },
+          {
+            "degree": "MASC",
+            "year": 2019,
+            "count": 6
+          },
+          {
+            "degree": "MASC",
+            "year": 2020,
+            "count": 7
+          },
+          {
+            "degree": "MASC",
+            "year": 2021,
+            "count": 11
+          },
+          {
+            "degree": "MASC",
+            "year": 2022,
+            "count": 7
+          },
+          {
+            "degree": "MASC",
+            "year": 2023,
+            "count": 11
+          },
+          {
+            "degree": "MASC",
+            "year": 2024,
+            "count": 11
+          },
+          {
+            "degree": "MASC",
+            "year": 2025,
+            "count": 12
+          },
+          {
+            "degree": "MASC",
+            "year": 2026,
+            "count": 9
+          },
+          {
+            "degree": "MEL",
+            "year": 2015,
+            "count": 5
+          },
+          {
+            "degree": "MEL",
+            "year": 2016,
+            "count": 7
+          },
+          {
+            "degree": "MEL",
+            "year": 2017,
+            "count": 4
+          },
+          {
+            "degree": "MEL",
+            "year": 2018,
+            "count": 5
+          },
+          {
+            "degree": "MEL",
+            "year": 2019,
+            "count": 2
+          },
+          {
+            "degree": "MEL",
+            "year": 2020,
+            "count": 7
+          },
+          {
+            "degree": "MEL",
+            "year": 2021,
+            "count": 2
+          },
+          {
+            "degree": "MEL",
+            "year": 2022,
+            "count": 4
+          },
+          {
+            "degree": "MEL",
+            "year": 2024,
+            "count": 0
+          },
+          {
+            "degree": "MSC",
+            "year": 2011,
+            "count": 0
+          },
+          {
+            "degree": "MSC",
+            "year": 2013,
+            "count": 0
+          },
+          {
+            "degree": "MSC",
+            "year": 2014,
+            "count": 0
+          },
+          {
+            "degree": "MSC",
+            "year": 2015,
+            "count": 0
+          },
+          {
+            "degree": "MSC",
+            "year": 2016,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2017,
+            "count": 0
+          },
+          {
+            "degree": "MSC",
+            "year": 2018,
+            "count": 2
+          },
+          {
+            "degree": "MSC",
+            "year": 2019,
+            "count": 0
+          },
+          {
+            "degree": "MSC",
+            "year": 2020,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2021,
+            "count": 0
+          },
+          {
+            "degree": "MSC",
+            "year": 2022,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2023,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2024,
+            "count": 0
+          },
+          {
+            "degree": "MSC",
+            "year": 2025,
+            "count": 0
+          },
+          {
+            "degree": "MSC",
+            "year": 2026,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2010,
+            "count": 11
+          },
+          {
+            "degree": "PHD",
+            "year": 2011,
+            "count": 9
+          },
+          {
+            "degree": "PHD",
+            "year": 2012,
+            "count": 18
+          },
+          {
+            "degree": "PHD",
+            "year": 2013,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2014,
+            "count": 8
+          },
+          {
+            "degree": "PHD",
+            "year": 2015,
+            "count": 10
+          },
+          {
+            "degree": "PHD",
+            "year": 2016,
+            "count": 14
+          },
+          {
+            "degree": "PHD",
+            "year": 2017,
+            "count": 6
+          },
+          {
+            "degree": "PHD",
+            "year": 2018,
+            "count": 12
+          },
+          {
+            "degree": "PHD",
+            "year": 2019,
+            "count": 5
+          },
+          {
+            "degree": "PHD",
+            "year": 2020,
+            "count": 6
+          },
+          {
+            "degree": "PHD",
+            "year": 2021,
+            "count": 12
+          },
+          {
+            "degree": "PHD",
+            "year": 2022,
+            "count": 8
+          },
+          {
+            "degree": "PHD",
+            "year": 2023,
+            "count": 6
+          },
+          {
+            "degree": "PHD",
+            "year": 2024,
+            "count": 9
+          },
+          {
+            "degree": "PHD",
+            "year": 2025,
+            "count": 3
+          },
+          {
+            "degree": "PHD",
+            "year": 2026,
+            "count": 3
+          }
+        ],
+        "totals": {
+          "MASC": 182,
+          "MEL": 36,
+          "MSC": 8,
+          "PHD": 144
+        }
+      },
+      "enrollment": {
+        "yearly": [
+          {
+            "degree": "MASC",
+            "year": 2010,
+            "count": 112
+          },
+          {
+            "degree": "MASC",
+            "year": 2011,
+            "count": 100
+          },
+          {
+            "degree": "MASC",
+            "year": 2012,
+            "count": 102
+          },
+          {
+            "degree": "MASC",
+            "year": 2013,
+            "count": 108
+          },
+          {
+            "degree": "MASC",
+            "year": 2014,
+            "count": 101
+          },
+          {
+            "degree": "MASC",
+            "year": 2015,
+            "count": 94
+          },
+          {
+            "degree": "MASC",
+            "year": 2016,
+            "count": 80
+          },
+          {
+            "degree": "MASC",
+            "year": 2017,
+            "count": 81
+          },
+          {
+            "degree": "MASC",
+            "year": 2018,
+            "count": 89
+          },
+          {
+            "degree": "MASC",
+            "year": 2019,
+            "count": 79
+          },
+          {
+            "degree": "MASC",
+            "year": 2020,
+            "count": 72
+          },
+          {
+            "degree": "MASC",
+            "year": 2021,
+            "count": 70
+          },
+          {
+            "degree": "MASC",
+            "year": 2022,
+            "count": 71
+          },
+          {
+            "degree": "MASC",
+            "year": 2023,
+            "count": 79
+          },
+          {
+            "degree": "MASC",
+            "year": 2024,
+            "count": 92
+          },
+          {
+            "degree": "MASC",
+            "year": 2025,
+            "count": 102
+          },
+          {
+            "degree": "MASC",
+            "year": 2026,
+            "count": 35
+          },
+          {
+            "degree": "MEL",
+            "year": 2015,
+            "count": 10
+          },
+          {
+            "degree": "MEL",
+            "year": 2016,
+            "count": 19
+          },
+          {
+            "degree": "MEL",
+            "year": 2017,
+            "count": 15
+          },
+          {
+            "degree": "MEL",
+            "year": 2018,
+            "count": 14
+          },
+          {
+            "degree": "MEL",
+            "year": 2019,
+            "count": 9
+          },
+          {
+            "degree": "MEL",
+            "year": 2020,
+            "count": 16
+          },
+          {
+            "degree": "MEL",
+            "year": 2021,
+            "count": 11
+          },
+          {
+            "degree": "MEL",
+            "year": 2022,
+            "count": 10
+          },
+          {
+            "degree": "MEL",
+            "year": 2023,
+            "count": 4
+          },
+          {
+            "degree": "MENG",
+            "year": 2022,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2010,
+            "count": 6
+          },
+          {
+            "degree": "MSC",
+            "year": 2011,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2016,
+            "count": 3
+          },
+          {
+            "degree": "MSC",
+            "year": 2017,
+            "count": 3
+          },
+          {
+            "degree": "MSC",
+            "year": 2018,
+            "count": 5
+          },
+          {
+            "degree": "MSC",
+            "year": 2019,
+            "count": 6
+          },
+          {
+            "degree": "MSC",
+            "year": 2020,
+            "count": 8
+          },
+          {
+            "degree": "MSC",
+            "year": 2021,
+            "count": 5
+          },
+          {
+            "degree": "MSC",
+            "year": 2022,
+            "count": 4
+          },
+          {
+            "degree": "MSC",
+            "year": 2023,
+            "count": 6
+          },
+          {
+            "degree": "MSC",
+            "year": 2024,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2026,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2010,
+            "count": 162
+          },
+          {
+            "degree": "PHD",
+            "year": 2011,
+            "count": 183
+          },
+          {
+            "degree": "PHD",
+            "year": 2012,
+            "count": 226
+          },
+          {
+            "degree": "PHD",
+            "year": 2013,
+            "count": 208
+          },
+          {
+            "degree": "PHD",
+            "year": 2014,
+            "count": 183
+          },
+          {
+            "degree": "PHD",
+            "year": 2015,
+            "count": 167
+          },
+          {
+            "degree": "PHD",
+            "year": 2016,
+            "count": 174
+          },
+          {
+            "degree": "PHD",
+            "year": 2017,
+            "count": 169
+          },
+          {
+            "degree": "PHD",
+            "year": 2018,
+            "count": 171
+          },
+          {
+            "degree": "PHD",
+            "year": 2019,
+            "count": 161
+          },
+          {
+            "degree": "PHD",
+            "year": 2020,
+            "count": 164
+          },
+          {
+            "degree": "PHD",
+            "year": 2021,
+            "count": 177
+          },
+          {
+            "degree": "PHD",
+            "year": 2022,
+            "count": 151
+          },
+          {
+            "degree": "PHD",
+            "year": 2023,
+            "count": 139
+          },
+          {
+            "degree": "PHD",
+            "year": 2024,
+            "count": 135
+          },
+          {
+            "degree": "PHD",
+            "year": 2025,
+            "count": 131
+          },
+          {
+            "degree": "PHD",
+            "year": 2026,
+            "count": 44
+          }
+        ],
+        "totals": {
+          "MASC": 1467,
+          "MEL": 108,
+          "MENG": 1,
+          "MSC": 50,
+          "PHD": 2745
+        }
+      },
+      "degreesAwarded": {
+        "yearly": [
+          {
+            "degree": "MASC",
+            "year": 2010,
+            "count": 5
+          },
+          {
+            "degree": "MASC",
+            "year": 2011,
+            "count": 10
+          },
+          {
+            "degree": "MASC",
+            "year": 2012,
+            "count": 13
+          },
+          {
+            "degree": "MASC",
+            "year": 2013,
+            "count": 11
+          },
+          {
+            "degree": "MASC",
+            "year": 2014,
+            "count": 9
+          },
+          {
+            "degree": "MASC",
+            "year": 2015,
+            "count": 10
+          },
+          {
+            "degree": "MASC",
+            "year": 2016,
+            "count": 14
+          },
+          {
+            "degree": "MASC",
+            "year": 2017,
+            "count": 7
+          },
+          {
+            "degree": "MASC",
+            "year": 2018,
+            "count": 13
+          },
+          {
+            "degree": "MASC",
+            "year": 2019,
+            "count": 3
+          },
+          {
+            "degree": "MASC",
+            "year": 2020,
+            "count": 11
+          },
+          {
+            "degree": "MASC",
+            "year": 2021,
+            "count": 9
+          },
+          {
+            "degree": "MASC",
+            "year": 2022,
+            "count": 6
+          },
+          {
+            "degree": "MASC",
+            "year": 2023,
+            "count": 10
+          },
+          {
+            "degree": "MASC",
+            "year": 2024,
+            "count": 6
+          },
+          {
+            "degree": "MASC",
+            "year": 2025,
+            "count": 8
+          },
+          {
+            "degree": "MASC",
+            "year": 2026,
+            "count": 5
+          },
+          {
+            "degree": "MEL",
+            "year": 2017,
+            "count": 5
+          },
+          {
+            "degree": "MEL",
+            "year": 2018,
+            "count": 7
+          },
+          {
+            "degree": "MEL",
+            "year": 2019,
+            "count": 4
+          },
+          {
+            "degree": "MEL",
+            "year": 2020,
+            "count": 5
+          },
+          {
+            "degree": "MEL",
+            "year": 2021,
+            "count": 2
+          },
+          {
+            "degree": "MEL",
+            "year": 2022,
+            "count": 7
+          },
+          {
+            "degree": "MEL",
+            "year": 2023,
+            "count": 2
+          },
+          {
+            "degree": "MEL",
+            "year": 2024,
+            "count": 4
+          },
+          {
+            "degree": "MENG",
+            "year": 2023,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2011,
+            "count": 2
+          },
+          {
+            "degree": "MSC",
+            "year": 2018,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2021,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2022,
+            "count": 1
+          },
+          {
+            "degree": "MSC",
+            "year": 2024,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2010,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2011,
+            "count": 10
+          },
+          {
+            "degree": "PHD",
+            "year": 2012,
+            "count": 5
+          },
+          {
+            "degree": "PHD",
+            "year": 2013,
+            "count": 8
+          },
+          {
+            "degree": "PHD",
+            "year": 2014,
+            "count": 16
+          },
+          {
+            "degree": "PHD",
+            "year": 2015,
+            "count": 15
+          },
+          {
+            "degree": "PHD",
+            "year": 2016,
+            "count": 10
+          },
+          {
+            "degree": "PHD",
+            "year": 2017,
+            "count": 8
+          },
+          {
+            "degree": "PHD",
+            "year": 2018,
+            "count": 12
+          },
+          {
+            "degree": "PHD",
+            "year": 2019,
+            "count": 7
+          },
+          {
+            "degree": "PHD",
+            "year": 2020,
+            "count": 9
+          },
+          {
+            "degree": "PHD",
+            "year": 2021,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2022,
+            "count": 7
+          },
+          {
+            "degree": "PHD",
+            "year": 2023,
+            "count": 11
+          },
+          {
+            "degree": "PHD",
+            "year": 2024,
+            "count": 10
+          },
+          {
+            "degree": "PHD",
+            "year": 2025,
+            "count": 5
+          },
+          {
+            "degree": "PHD",
+            "year": 2026,
+            "count": 5
+          }
+        ],
+        "totals": {
+          "MASC": 150,
+          "MEL": 36,
+          "MENG": 1,
+          "MSC": 7,
+          "PHD": 146
+        }
+      }
+    },
+    "MINE": {
+      "admissions": {
+        "yearly": [
+          {
+            "degree": "MASC",
+            "year": 2010,
+            "count": 7
+          },
+          {
+            "degree": "MASC",
+            "year": 2011,
+            "count": 14
+          },
+          {
+            "degree": "MASC",
+            "year": 2012,
+            "count": 7
+          },
+          {
+            "degree": "MASC",
+            "year": 2013,
+            "count": 18
+          },
+          {
+            "degree": "MASC",
+            "year": 2014,
+            "count": 11
+          },
+          {
+            "degree": "MASC",
+            "year": 2015,
+            "count": 10
+          },
+          {
+            "degree": "MASC",
+            "year": 2016,
+            "count": 8
+          },
+          {
+            "degree": "MASC",
+            "year": 2017,
+            "count": 13
+          },
+          {
+            "degree": "MASC",
+            "year": 2018,
+            "count": 19
+          },
+          {
+            "degree": "MASC",
+            "year": 2019,
+            "count": 15
+          },
+          {
+            "degree": "MASC",
+            "year": 2020,
+            "count": 6
+          },
+          {
+            "degree": "MASC",
+            "year": 2021,
+            "count": 16
+          },
+          {
+            "degree": "MASC",
+            "year": 2022,
+            "count": 11
+          },
+          {
+            "degree": "MASC",
+            "year": 2023,
+            "count": 6
+          },
+          {
+            "degree": "MASC",
+            "year": 2024,
+            "count": 5
+          },
+          {
+            "degree": "MASC",
+            "year": 2025,
+            "count": 5
+          },
+          {
+            "degree": "MASC",
+            "year": 2026,
+            "count": 2
+          },
+          {
+            "degree": "MENG",
+            "year": 2010,
+            "count": 24
+          },
+          {
+            "degree": "MENG",
+            "year": 2011,
+            "count": 22
+          },
+          {
+            "degree": "MENG",
+            "year": 2012,
+            "count": 19
+          },
+          {
+            "degree": "MENG",
+            "year": 2013,
+            "count": 23
+          },
+          {
+            "degree": "MENG",
+            "year": 2014,
+            "count": 26
+          },
+          {
+            "degree": "MENG",
+            "year": 2015,
+            "count": 26
+          },
+          {
+            "degree": "MENG",
+            "year": 2016,
+            "count": 21
+          },
+          {
+            "degree": "MENG",
+            "year": 2017,
+            "count": 25
+          },
+          {
+            "degree": "MENG",
+            "year": 2018,
+            "count": 22
+          },
+          {
+            "degree": "MENG",
+            "year": 2019,
+            "count": 17
+          },
+          {
+            "degree": "MENG",
+            "year": 2020,
+            "count": 25
+          },
+          {
+            "degree": "MENG",
+            "year": 2021,
+            "count": 32
+          },
+          {
+            "degree": "MENG",
+            "year": 2022,
+            "count": 22
+          },
+          {
+            "degree": "MENG",
+            "year": 2023,
+            "count": 24
+          },
+          {
+            "degree": "MENG",
+            "year": 2024,
+            "count": 23
+          },
+          {
+            "degree": "MENG",
+            "year": 2025,
+            "count": 17
+          },
+          {
+            "degree": "MENG",
+            "year": 2026,
+            "count": 18
+          },
+          {
+            "degree": "PHD",
+            "year": 2010,
+            "count": 7
+          },
+          {
+            "degree": "PHD",
+            "year": 2011,
+            "count": 0
+          },
+          {
+            "degree": "PHD",
+            "year": 2012,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2013,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2014,
+            "count": 6
+          },
+          {
+            "degree": "PHD",
+            "year": 2015,
+            "count": 5
+          },
+          {
+            "degree": "PHD",
+            "year": 2016,
+            "count": 7
+          },
+          {
+            "degree": "PHD",
+            "year": 2017,
+            "count": 9
+          },
+          {
+            "degree": "PHD",
+            "year": 2018,
+            "count": 11
+          },
+          {
+            "degree": "PHD",
+            "year": 2019,
+            "count": 10
+          },
+          {
+            "degree": "PHD",
+            "year": 2020,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2021,
+            "count": 6
+          },
+          {
+            "degree": "PHD",
+            "year": 2022,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2023,
+            "count": 3
+          },
+          {
+            "degree": "PHD",
+            "year": 2024,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2025,
+            "count": 7
+          },
+          {
+            "degree": "PHD",
+            "year": 2026,
+            "count": 2
+          }
+        ],
+        "totals": {
+          "MASC": 173,
+          "MENG": 386,
+          "PHD": 87
+        }
+      },
+      "enrollment": {
+        "yearly": [
+          {
+            "degree": "MASC",
+            "year": 2010,
+            "count": 80
+          },
+          {
+            "degree": "MASC",
+            "year": 2011,
+            "count": 87
+          },
+          {
+            "degree": "MASC",
+            "year": 2012,
+            "count": 68
+          },
+          {
+            "degree": "MASC",
+            "year": 2013,
+            "count": 98
+          },
+          {
+            "degree": "MASC",
+            "year": 2014,
+            "count": 117
+          },
+          {
+            "degree": "MASC",
+            "year": 2015,
+            "count": 118
+          },
+          {
+            "degree": "MASC",
+            "year": 2016,
+            "count": 104
+          },
+          {
+            "degree": "MASC",
+            "year": 2017,
+            "count": 93
+          },
+          {
+            "degree": "MASC",
+            "year": 2018,
+            "count": 116
+          },
+          {
+            "degree": "MASC",
+            "year": 2019,
+            "count": 124
+          },
+          {
+            "degree": "MASC",
+            "year": 2020,
+            "count": 110
+          },
+          {
+            "degree": "MASC",
+            "year": 2021,
+            "count": 131
+          },
+          {
+            "degree": "MASC",
+            "year": 2022,
+            "count": 112
+          },
+          {
+            "degree": "MASC",
+            "year": 2023,
+            "count": 102
+          },
+          {
+            "degree": "MASC",
+            "year": 2024,
+            "count": 92
+          },
+          {
+            "degree": "MASC",
+            "year": 2025,
+            "count": 69
+          },
+          {
+            "degree": "MASC",
+            "year": 2026,
+            "count": 19
+          },
+          {
+            "degree": "MENG",
+            "year": 2010,
+            "count": 94
+          },
+          {
+            "degree": "MENG",
+            "year": 2011,
+            "count": 102
+          },
+          {
+            "degree": "MENG",
+            "year": 2012,
+            "count": 98
+          },
+          {
+            "degree": "MENG",
+            "year": 2013,
+            "count": 111
+          },
+          {
+            "degree": "MENG",
+            "year": 2014,
+            "count": 121
+          },
+          {
+            "degree": "MENG",
+            "year": 2015,
+            "count": 125
+          },
+          {
+            "degree": "MENG",
+            "year": 2016,
+            "count": 103
+          },
+          {
+            "degree": "MENG",
+            "year": 2017,
+            "count": 111
+          },
+          {
+            "degree": "MENG",
+            "year": 2018,
+            "count": 103
+          },
+          {
+            "degree": "MENG",
+            "year": 2019,
+            "count": 98
+          },
+          {
+            "degree": "MENG",
+            "year": 2020,
+            "count": 112
+          },
+          {
+            "degree": "MENG",
+            "year": 2021,
+            "count": 151
+          },
+          {
+            "degree": "MENG",
+            "year": 2022,
+            "count": 158
+          },
+          {
+            "degree": "MENG",
+            "year": 2023,
+            "count": 136
+          },
+          {
+            "degree": "MENG",
+            "year": 2024,
+            "count": 135
+          },
+          {
+            "degree": "MENG",
+            "year": 2025,
+            "count": 126
+          },
+          {
+            "degree": "MENG",
+            "year": 2026,
+            "count": 47
+          },
+          {
+            "degree": "PHD",
+            "year": 2010,
+            "count": 99
+          },
+          {
+            "degree": "PHD",
+            "year": 2011,
+            "count": 84
+          },
+          {
+            "degree": "PHD",
+            "year": 2012,
+            "count": 87
+          },
+          {
+            "degree": "PHD",
+            "year": 2013,
+            "count": 72
+          },
+          {
+            "degree": "PHD",
+            "year": 2014,
+            "count": 72
+          },
+          {
+            "degree": "PHD",
+            "year": 2015,
+            "count": 71
+          },
+          {
+            "degree": "PHD",
+            "year": 2016,
+            "count": 87
+          },
+          {
+            "degree": "PHD",
+            "year": 2017,
+            "count": 89
+          },
+          {
+            "degree": "PHD",
+            "year": 2018,
+            "count": 113
+          },
+          {
+            "degree": "PHD",
+            "year": 2019,
+            "count": 123
+          },
+          {
+            "degree": "PHD",
+            "year": 2020,
+            "count": 108
+          },
+          {
+            "degree": "PHD",
+            "year": 2021,
+            "count": 115
+          },
+          {
+            "degree": "PHD",
+            "year": 2022,
+            "count": 108
+          },
+          {
+            "degree": "PHD",
+            "year": 2023,
+            "count": 93
+          },
+          {
+            "degree": "PHD",
+            "year": 2024,
+            "count": 67
+          },
+          {
+            "degree": "PHD",
+            "year": 2025,
+            "count": 68
+          },
+          {
+            "degree": "PHD",
+            "year": 2026,
+            "count": 23
+          }
+        ],
+        "totals": {
+          "MASC": 1640,
+          "MENG": 1931,
+          "PHD": 1479
+        }
+      },
+      "degreesAwarded": {
+        "yearly": [
+          {
+            "degree": "MASC",
+            "year": 2010,
+            "count": 7
+          },
+          {
+            "degree": "MASC",
+            "year": 2011,
+            "count": 5
+          },
+          {
+            "degree": "MASC",
+            "year": 2012,
+            "count": 9
+          },
+          {
+            "degree": "MASC",
+            "year": 2013,
+            "count": 10
+          },
+          {
+            "degree": "MASC",
+            "year": 2014,
+            "count": 7
+          },
+          {
+            "degree": "MASC",
+            "year": 2015,
+            "count": 8
+          },
+          {
+            "degree": "MASC",
+            "year": 2016,
+            "count": 15
+          },
+          {
+            "degree": "MASC",
+            "year": 2017,
+            "count": 11
+          },
+          {
+            "degree": "MASC",
+            "year": 2018,
+            "count": 11
+          },
+          {
+            "degree": "MASC",
+            "year": 2019,
+            "count": 8
+          },
+          {
+            "degree": "MASC",
+            "year": 2020,
+            "count": 8
+          },
+          {
+            "degree": "MASC",
+            "year": 2021,
+            "count": 9
+          },
+          {
+            "degree": "MASC",
+            "year": 2022,
+            "count": 9
+          },
+          {
+            "degree": "MASC",
+            "year": 2023,
+            "count": 9
+          },
+          {
+            "degree": "MASC",
+            "year": 2024,
+            "count": 7
+          },
+          {
+            "degree": "MASC",
+            "year": 2025,
+            "count": 10
+          },
+          {
+            "degree": "MASC",
+            "year": 2026,
+            "count": 6
+          },
+          {
+            "degree": "MENG",
+            "year": 2010,
+            "count": 7
+          },
+          {
+            "degree": "MENG",
+            "year": 2011,
+            "count": 6
+          },
+          {
+            "degree": "MENG",
+            "year": 2012,
+            "count": 25
+          },
+          {
+            "degree": "MENG",
+            "year": 2013,
+            "count": 20
+          },
+          {
+            "degree": "MENG",
+            "year": 2014,
+            "count": 20
+          },
+          {
+            "degree": "MENG",
+            "year": 2015,
+            "count": 20
+          },
+          {
+            "degree": "MENG",
+            "year": 2016,
+            "count": 23
+          },
+          {
+            "degree": "MENG",
+            "year": 2017,
+            "count": 19
+          },
+          {
+            "degree": "MENG",
+            "year": 2018,
+            "count": 29
+          },
+          {
+            "degree": "MENG",
+            "year": 2019,
+            "count": 16
+          },
+          {
+            "degree": "MENG",
+            "year": 2020,
+            "count": 17
+          },
+          {
+            "degree": "MENG",
+            "year": 2021,
+            "count": 20
+          },
+          {
+            "degree": "MENG",
+            "year": 2022,
+            "count": 17
+          },
+          {
+            "degree": "MENG",
+            "year": 2023,
+            "count": 32
+          },
+          {
+            "degree": "MENG",
+            "year": 2024,
+            "count": 30
+          },
+          {
+            "degree": "MENG",
+            "year": 2025,
+            "count": 25
+          },
+          {
+            "degree": "MENG",
+            "year": 2026,
+            "count": 9
+          },
+          {
+            "degree": "PHD",
+            "year": 2010,
+            "count": 3
+          },
+          {
+            "degree": "PHD",
+            "year": 2011,
+            "count": 5
+          },
+          {
+            "degree": "PHD",
+            "year": 2012,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2013,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2014,
+            "count": 5
+          },
+          {
+            "degree": "PHD",
+            "year": 2015,
+            "count": 6
+          },
+          {
+            "degree": "PHD",
+            "year": 2016,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2017,
+            "count": 6
+          },
+          {
+            "degree": "PHD",
+            "year": 2018,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2019,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2020,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2021,
+            "count": 4
+          },
+          {
+            "degree": "PHD",
+            "year": 2022,
+            "count": 1
+          },
+          {
+            "degree": "PHD",
+            "year": 2023,
+            "count": 8
+          },
+          {
+            "degree": "PHD",
+            "year": 2024,
+            "count": 11
+          },
+          {
+            "degree": "PHD",
+            "year": 2025,
+            "count": 2
+          },
+          {
+            "degree": "PHD",
+            "year": 2026,
+            "count": 4
+          }
+        ],
+        "totals": {
+          "MASC": 149,
+          "MENG": 335,
+          "PHD": 69
+        }
+      }
+    }
+  }
+}

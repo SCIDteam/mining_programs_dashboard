@@ -154,9 +154,9 @@ def export_dashboard_data(
         )
 
 def main():
-    enrollment_path = Path("data/UBC G+PS Graduate Student Enrolment.xlsx")
-    admissions_path = Path("data/UBC G+PS Graduate Student Admissions.xlsx")
-    degrees_path = Path("data/UBC G+PS Graduate Degrees Awarded.xlsx")
+    enrollment_path = Path("source_data/UBC G+PS Graduate Student Enrolment.xlsx")
+    admissions_path = Path("source_data/UBC G+PS Graduate Student Admissions.xlsx")
+    degrees_path = Path("source_data/UBC G+PS Graduate Degrees Awarded.xlsx")
 
     data = read_data(
         enrollment_path=enrollment_path,
