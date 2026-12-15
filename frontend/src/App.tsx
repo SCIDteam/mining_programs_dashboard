@@ -61,11 +61,6 @@ export default function App() {
       color: degreeColors[option.id],
     }));
 
-  const handleUnitChange = (value: SelectedUnit) => {
-    setSelectedUnit(value);
-    setSelectedDegrees(null);
-  };
-
   const toggleDegree = (value: string) => {
     setSelectedDegrees((current) => {
       const selected =
